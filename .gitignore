@@ -1,1 +1,29 @@
+# File hasil kompilasi
 *.exe
+*.out
+*.o
+*.obj
+
+# File sementara
+*.tmp
+*.log
+*.bak
+
+# File konfigurasi editor
+.vscode/
+.idea/
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File backup
+*~
+*.swp
+*.swo
+
+# File hasil build
+build/
+bin/
+obj/

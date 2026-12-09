@@ -1,7 +1,7 @@
 # DOKUMENTASI PENGUJIAN PROGRAM
 
 
-**Nama / Kelas:** Muhammad Zidan Fawwaz Alkhatabi
+**Nama:** Muhammad Zidan Fawwaz Alkhatabi
 **Judul Proyek:** Pencatat dan Analisis Waktu Tidur Mahasiswa  
 =======
 **Nama / Kelas:** Muhammad Zidan Fawwaz Alkhatabi / MKB 1B  
